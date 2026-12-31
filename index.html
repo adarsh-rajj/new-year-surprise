@@ -14,7 +14,7 @@
     const previewUnlocked = new URLSearchParams(window.location.search).has('preview');
     document.documentElement.classList.toggle(
       'surprise-locked',
-      !previewUnlocked && Date.now() < new Date('2026-12-30T23:59:00+05:30').getTime()
+      !previewUnlocked && Date.now() < new Date('2027-01-01T00:00:00+05:30').getTime()
     );
   </script>
 </head>
