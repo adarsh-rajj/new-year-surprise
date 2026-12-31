@@ -189,6 +189,34 @@ body {
     radial-gradient(ellipse at 50% 65%, #6b244b 0%, #301023 55%, #250b22 100%);
 }
 .final-year { color: rgba(255,244,248,.72); text-shadow: 0 0 45px rgba(255,95,145,.38); }
+.finale-content {
+  width: min(720px, calc(100% - 40px));
+}
+.finale .final-message {
+  max-width: 620px;
+  color: #efd5df;
+  font-size: 13px;
+  line-height: 1.85;
+}
+.finale .next-year-note {
+  max-width: 560px;
+  margin: 30px auto 34px;
+  padding: 22px 28px;
+  color: #fff2f7;
+  font: italic 18px/1.65 var(--serif);
+  border-top: 1px solid rgba(255,180,202,.35);
+  border-bottom: 1px solid rgba(255,180,202,.35);
+  background: linear-gradient(90deg, transparent, rgba(255,255,255,.045), transparent);
+  text-shadow: 0 0 20px rgba(255,95,145,.22);
+}
+.finale .next-year-note::before {
+  content: "♡";
+  display: block;
+  margin-bottom: 8px;
+  color: #ff86aa;
+  font-size: 20px;
+  line-height: 1;
+}
 .countdown b { color: #fff1f6; }
 .countdown span, .countdown-caption, footer { color: #d99db4; }
 .countdown i { color: #ff86aa; }
